@@ -1,0 +1,38 @@
+{
+  "name": "quran-app",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "db:migrate": "npx tsx db/migrate.ts",
+    "db:seed": "npx tsx db/seed.ts",
+    "db:setup": "npm run db:migrate && npm run db:seed",
+    "embeddings:seed": "npx tsx scripts/seed-embeddings.ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.74.0",
+    "@huggingface/inference": "^4.13.12",
+    "axios": "^1.13.5",
+    "dotenv": "^17.3.1",
+    "lucide-react": "^0.564.0",
+    "next": "14.2.35",
+    "pg": "^8.18.0",
+    "react": "^18",
+    "react-dom": "^18"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "@types/pg": "^8.16.0",
+    "@types/react": "^18",
+    "@types/react-dom": "^18",
+    "eslint": "^8",
+    "eslint-config-next": "14.2.35",
+    "postcss": "^8",
+    "tailwindcss": "^3.4.1",
+    "tsx": "^4.21.0",
+    "typescript": "^5"
+  }
+}
